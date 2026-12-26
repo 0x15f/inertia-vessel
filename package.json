@@ -1,0 +1,40 @@
+{
+  "name": "@0x15f/inertia-vessel",
+  "version": "0.1.0",
+  "description": "Inertia v3 React SSR for Vessel API routes",
+  "license": "MIT",
+  "author": "Jake Casto",
+  "repository": "github:0x15f/inertia-vessel",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build:example": "cd example && vessel build",
+    "start:example": "cd example && vessel start --host 127.0.0.1 --port 13714 --engine node"
+  },
+  "peerDependencies": {
+    "@inertiajs/core": "^3.11.0",
+    "@inertiajs/react": "^3.11.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vessel-react": "0.2.0-alpha.18"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^6.0.3"
+  }
+}
